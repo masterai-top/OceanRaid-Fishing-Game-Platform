@@ -1,6 +1,6 @@
 [简体中文](README.md) | [繁體中文](README.zh-TW.md) | [English](README.en.md)
 
-# OceanRaid 多人街機捕魚遊戲平台
+#捕魚|多人街機捕魚遊戲平台
 
 > 採用 Cocos 用戶端 + Python/C++ 遊戲伺服器 + Node.js 營運後台的多人街機捕魚遊戲平台原始碼。
 
@@ -17,7 +17,7 @@ OceanRaid 是一套面向行動裝置與街機娛樂產品的捕魚遊戲全端�
 專題頁面：[捕魚原始碼](https://masterai-top.github.io/OceanRaid-Fishing-Game-Platform/zh-tw/fishing-game-source-code.html) · [街機捕魚](https://masterai-top.github.io/OceanRaid-Fishing-Game-Platform/zh-tw/arcade-fishing-game.html) · [捕魚遊戲與打魚原始碼](https://masterai-top.github.io/OceanRaid-Fishing-Game-Platform/zh-tw/fish-shooting-game-source-code.html)
 
 
-> **目前公開範圍：** `server-python/`、`server-cpp/`、`admin/`、`database/` 與測試構成可執行的 `0.1.0` 基礎框架。公開的 `client/src/` 目前包含好友、登入、設定相關 Lua 模組及部分 Windows 執行函式庫，並不是可在乾淨環境獨立重建的完整 Cocos 用戶端。玩法、截圖與歷史營運數據屬於產品資料；完整商業交付應以書面清單和驗收結果為準。詳見 [PUBLIC-SCOPE.md](PUBLIC-SCOPE.md)。
+> **目前公開範圍：** `server-python/`、`server-cpp/`、`admin/`、`database/` 與測試構成可執行的 `0.1.0` 基礎框架。公開的 `client/src/` 目前包含好友、登入、設定相關 Lua 模組，是可在乾淨環境獨立重建的完整 Cocos 用戶端。玩法、截圖與歷史營運數據屬於產品資料；完整商業交付應以書面清單和驗收結果為準。詳見 [PUBLIC-SCOPE.md](PUBLIC-SCOPE.md)。
 
 
 ## 核心捕魚玩法
